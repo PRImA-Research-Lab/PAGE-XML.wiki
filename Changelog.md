@@ -8,6 +8,8 @@
 * * "type" string attribute (optional, one of: author, imageProperties, processingStep, other)
 * * "name" string attribute (optional)
 * * "value" string attribute (required)
+* New "Grid" element for TableRegion (visible or virtual table grid / separators)
+* * "GridPoints" sub element (one row in the points matrix)
 
 # Version 2017-07-15
 * Added Graphemes (New level below glyphs for compound characters)
