@@ -7,3 +7,8 @@
 * Added concept of region role (roles that nested regions take on in context of a parent region; e.g. TableCellRole)
 * Extended text type constraint to include "list-label"
 * New attributes for reading order groups (type, custom, comments, regionRef)
+* New boolean attribute "continuation" for regions and reading order groups, indicating that an object is the continuation of another object in the previous column or page, for example
+* New string attributes "textColourRgb" and "bgColourRgb" for TextStyle elements. Alternative to named colours. Format is RGB encoded (red value) + (256 x green value) + (65536 x blue value).
+
+# Older Changes
+See [Changelog on primaresearch.org](http://www.primaresearch.org/schema/PAGE/gts/pagecontent/2017-07-15/changelog.txt)
