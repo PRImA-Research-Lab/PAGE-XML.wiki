@@ -1,6 +1,8 @@
 # Version 2018-07-15
 * Added MapRegion
 * New confidence attribute ("conf") for Coords (polygons) and ReadingOrder (value 0..1, confidence of algorithm that produced the object)
+* New "header" boolean attribute for TableCellRole (is the cell a column or row header?)
+
 
 # Version 2017-07-15
 * Added Graphemes (New level below glyphs for compound characters)
