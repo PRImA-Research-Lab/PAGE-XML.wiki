@@ -2,6 +2,7 @@
 * Added MapRegion
 * New confidence attribute ("conf") for Coords (polygons) and ReadingOrder (value 0..1, confidence of algorithm that produced the object)
 * New "header" boolean attribute for TableCellRole (is the cell a column or row header?)
+* New "index" int attribute for TextLine (Position (order number) of the text line within its parent text region)
 
 
 # Version 2017-07-15
