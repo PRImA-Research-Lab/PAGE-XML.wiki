@@ -11,6 +11,9 @@
 * New "Grid" element for TableRegion (visible or virtual table grid / separators)
 * * "GridPoints" sub element (one row in the points matrix)
 * Changed RelationType: Instead of 2 RegionRef sub elements there is now SourceRegionRef and TargetRegionRef
+* Added feature for semantic labels / tags for: MetadataItem, Page, regions, textlines, words, glyphs, reading order groups, Relation
+* * Labels element - groups labels from the same model
+* * Label element - the actual label
 
 # Version 2017-07-15
 * Added Graphemes (New level below glyphs for compound characters)
