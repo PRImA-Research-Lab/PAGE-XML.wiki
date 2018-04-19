@@ -4,6 +4,10 @@
 * New "header" boolean attribute for TableCellRole (is the cell a column or row header?)
 * New "index" int attribute for TextLine (Position (order number) of the text line within its parent text region)
 * New "imageXResolution", "imageYResolution", "imageResolutionUnit" attributes for Page
+* New element "MetadataItem" for Metadata (for extended metadata)
+** "type" string attribute (optional, one of: author, imageProperties, processingStep, other)
+** "name" string attribute (optional)
+** "value" string attribute (required)
 
 # Version 2017-07-15
 * Added Graphemes (New level below glyphs for compound characters)
