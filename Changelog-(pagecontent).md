@@ -14,6 +14,7 @@
 * Added feature for semantic labels / tags for: MetadataItem, Page, regions, textlines, words, glyphs, reading order groups, Relation
 * * Labels element - groups labels from the same model
 * * Label element - the actual label
+* Added "AlternativeImage" as optional child element to Region, TextLine, Word, and Glyph. External image for the respective object.
 
 # Version 2017-07-15
 * Added Graphemes (New level below glyphs for compound characters)
