@@ -1,6 +1,6 @@
 # Version 2018-07-15
 * Added MapRegion
-* New confidence attribute ("conf") for Page, Coords (polygons), BaseLine, and ReadingOrder (value 0..1, confidence of algorithm that produced the object)
+* New confidence attribute ("conf") for Page, Coords (polygons), BaseLine, ReadingOrder, and AlternativeImage (value 0..1, confidence of algorithm that produced the object)
 * New "header" boolean attribute for TableCellRole (is the cell a column or row header?)
 * New "index" int attribute for TextLine (Position (order number) of the text line within its parent text region)
 * New "imageXResolution", "imageYResolution", "imageResolutionUnit" attributes for Page
