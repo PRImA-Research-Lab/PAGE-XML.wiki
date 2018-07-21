@@ -8,6 +8,7 @@
 * * "type" string attribute (optional, one of: author, imageProperties, processingStep, other)
 * * "name" string attribute (optional)
 * * "value" string attribute (required)
+* * "date" dateTime (e.g. 2002-05-30T09:00:00) (optional)
 * New "Grid" element for TableRegion (visible or virtual table grid / separators)
 * * "GridPoints" sub element (one row in the points matrix)
 * Changed RelationType: Instead of 2 RegionRef sub elements there is now SourceRegionRef and TargetRegionRef. Added "id" attribute (required)
