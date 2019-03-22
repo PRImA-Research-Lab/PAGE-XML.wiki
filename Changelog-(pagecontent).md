@@ -1,3 +1,6 @@
+# Version 2019-07-15
+* Added TextStyle to Page element (default text style for whole page)
+
 # Version 2018-07-15
 * Added MapRegion and CustomRegion
 * New confidence attribute ("conf") for Page, Coords (polygons), BaseLine, ReadingOrder, and AlternativeImage (value 0..1, confidence of algorithm that produced the object)
