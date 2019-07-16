@@ -1,5 +1,7 @@
 # Version 2019-07-15
 * Added TextStyle to Page element (default text style for whole page)
+* Added "orientation" float attribute to Page element (skew for the whole page)
+* Added underlineStyle attribute to TextStyleType (valid values: singleLine, doubleLine, other)
 
 # Version 2018-07-15
 * Added MapRegion and CustomRegion
